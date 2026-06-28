@@ -1,5 +1,7 @@
+tensorflow==2.21.0
 numpy
 pandas
 matplotlib
 scikit-learn
-tensorflow
+seaborn
+joblib
